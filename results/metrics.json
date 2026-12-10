@@ -1,0 +1,153 @@
+{
+  "simulation": "differential drive with synthetic pose noise",
+  "tuning_routes": {
+    "offset_turns": {
+      "waypoints_m": [
+        [
+          0,
+          0
+        ],
+        [
+          1.45,
+          0
+        ],
+        [
+          2.65,
+          0.9
+        ],
+        [
+          3.85,
+          0.25
+        ],
+        [
+          5.0,
+          0.4
+        ]
+      ],
+      "seed": 10
+    },
+    "wide_bend": {
+      "waypoints_m": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.25
+        ],
+        [
+          2.75,
+          1.15
+        ],
+        [
+          3.2,
+          2.45
+        ],
+        [
+          4.6,
+          2.7
+        ]
+      ],
+      "seed": 21
+    }
+  },
+  "held_out_route": {
+    "waypoints_m": [
+      [
+        0,
+        0
+      ],
+      [
+        1.5,
+        0.05
+      ],
+      [
+        2.5,
+        1.05
+      ],
+      [
+        2.3,
+        2.4
+      ],
+      [
+        3.35,
+        3.4
+      ],
+      [
+        4.85,
+        3.15
+      ]
+    ],
+    "seed": 39,
+    "bezier_tensions": [
+      0.4,
+      0.24787871951889293,
+      0.25936329891275633,
+      0.26091572227641896,
+      0.25896126797858804
+    ]
+  },
+  "pose_filter_alpha": 0.85,
+  "tuning_trials": 27,
+  "baseline_gains": {
+    "heading_kp": 2.0,
+    "heading_kd": 0.12,
+    "lookahead_m": 0.45
+  },
+  "tuned_gains": {
+    "heading_kp": 1.4,
+    "heading_kd": 0.12,
+    "lookahead_m": 0.32
+  },
+  "held_out_results": {
+    "Baseline": {
+      "completed": true,
+      "duration_s": 39.300000000000004,
+      "route_length_m": 7.534319674202563,
+      "path_progress_fraction": 1.0,
+      "waypoints_reached": 6,
+      "waypoint_count": 6,
+      "final_position_error_m": 0.01816911116837782,
+      "mean_cross_track_error_m": 0.03054963166218955,
+      "rms_cross_track_error_m": 0.03417143844815092,
+      "mean_target_distance_m": 0.32514014092062715,
+      "mean_speed_m_s": 0.18971168513372172,
+      "speed_std_m_s": 0.03047177263141053,
+      "raw_position_rmse_m": 0.025642494298099675,
+      "filtered_position_rmse_m": 0.10736488140618136
+    },
+    "Tuned": {
+      "completed": true,
+      "duration_s": 39.900000000000006,
+      "route_length_m": 7.534319674202563,
+      "path_progress_fraction": 1.0,
+      "waypoints_reached": 6,
+      "waypoint_count": 6,
+      "final_position_error_m": 0.01601506031614947,
+      "mean_cross_track_error_m": 0.009909140347200937,
+      "rms_cross_track_error_m": 0.01721421083310033,
+      "mean_target_distance_m": 0.2078283545245197,
+      "mean_speed_m_s": 0.1899229152623675,
+      "speed_std_m_s": 0.028418063751174397,
+      "raw_position_rmse_m": 0.025642601986056158,
+      "filtered_position_rmse_m": 0.10726555794877815
+    },
+    "Tuned with raw pose": {
+      "completed": true,
+      "duration_s": 39.800000000000004,
+      "route_length_m": 7.534319674202563,
+      "path_progress_fraction": 0.994269473031466,
+      "waypoints_reached": 6,
+      "waypoint_count": 6,
+      "final_position_error_m": 0.04322696245521837,
+      "mean_cross_track_error_m": 0.011167754517290145,
+      "rms_cross_track_error_m": 0.018425293547868215,
+      "mean_target_distance_m": 0.3118851314123828,
+      "mean_speed_m_s": 0.18760123523094924,
+      "speed_std_m_s": 0.031720912892236976,
+      "raw_position_rmse_m": 0.025657546661009795,
+      "filtered_position_rmse_m": 0.025657546661009795
+    }
+  }
+}
